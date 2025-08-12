@@ -1,0 +1,9 @@
+{
+  "targets": [
+    {
+      "url": "https://example.org",
+      "selector": "title",
+      "label": "Example Title"
+    }
+  ]
+}
